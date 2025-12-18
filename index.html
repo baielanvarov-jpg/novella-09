@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Навелла сайт</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            max-width: 500px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            background: #4CAF50;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #43a047;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <p id="text">
+            Агай, биринчи семестрда 3 болсо да коюп турганыңызга чоң рахмат!
+        </p>
+        <button id="btn" onclick="nextText()">Далее</button>
+    </div>
+    <script>
+        function nextText() {
+            document.getElementById("text").innerText =
+                "Агай, кийинки семестрда жакшы окуганга аракет кылам, буйруса.";
+            document.getElementById("btn").style.display = "none";
+        }
+    </script>
+</body>
+
+</html>
